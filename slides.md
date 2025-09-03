@@ -20,7 +20,7 @@ css: unocss
 ---
 transition: fade-out
 layout: image
-image: ./assets/me.jpg
+image: /me.jpg
 ---
 
 # **О себе**
@@ -232,7 +232,7 @@ transition: fade
 ---
 layout: image-right
 transition: fade
-image: ./assets/ros_features.png
+image: /ros_features.png
 ---
 
 # **Особенности ROS**
@@ -385,7 +385,6 @@ transition: fade-out
 
 ---
 transition: slide-up
-background: https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80
 ---
 
 # **Неделя 1 - Введение в ROS2**
@@ -516,19 +515,19 @@ transition: fade
 ---
 layout: image
 transition: fade-out
-image: ./assets/sponsors.png
+image: /sponsors.png
 ---
 
 ---
 layout: image
 transition: fade-out
-image: ./assets/sber.png
+image: /sber.png
 ---
 
 ---
 layout: image
 transition: fade-out
-image: ./assets/offer.png
+image: /offer.png
 ---
 
 ---
@@ -596,7 +595,7 @@ wsl --install -d Ubuntu-22.04
 
 ---
 layout: image-right
-image: ./assets/turtlesim.png
+image: /turtlesim.png
 transition: fade
 ---
 
@@ -615,7 +614,7 @@ ros2 run turtlesim turtle_teleop_key
 ---
 transition: slide-up
 layout: image-right
-image: ./assets/terminal.gif
+image: /terminal.gif
 ---
 
 # IDE разработки ROS2
